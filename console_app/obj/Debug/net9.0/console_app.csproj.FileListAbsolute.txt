@@ -1,0 +1,14 @@
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\bin\Debug\net9.0\console_app.exe
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\bin\Debug\net9.0\console_app.deps.json
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\bin\Debug\net9.0\console_app.runtimeconfig.json
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\bin\Debug\net9.0\console_app.dll
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\bin\Debug\net9.0\console_app.pdb
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.AssemblyInfoInputs.cache
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.AssemblyInfo.cs
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.csproj.CoreCompileInputs.cache
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.dll
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\refint\console_app.dll
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.pdb
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\console_app.genruntimeconfig.cache
+C:\Users\tmondal019\source\repos\backend_testing\master_design_pattern_solid_yt_lecture\console_app\obj\Debug\net9.0\ref\console_app.dll
